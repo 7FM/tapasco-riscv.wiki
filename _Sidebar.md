@@ -1,7 +1,8 @@
 ## Debugging
 
-* [Installation and Setup](Setup)
+* [General Information](Debug-General-Information)
+* [Installation and Setup](Debug-Setup)
 * [OpenOCD](OpenOCD)
-* [Host Application](Host-Application)
+* [Host Application](Debug-Host-Application)
 * [Python Debugger](Python-Debugger)
 
