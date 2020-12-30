@@ -1,11 +1,10 @@
-## Required Setup
+## Prerequisites
 
-1. TaPaSCo RISC-V PE with JTAG/DMI port
-2. TaPaSCo version with AXI-to-DMI or AXI-to-JTAG module
-3. Bitstream generated with feature `DmiDebug` or `JtagDebug`
-4. TaPaSCo host application with RISC-V Debug Generator
-5. OpenOCD patch and build with TaPaSCo driver
-6. RISC-V version of GDB
+1. TaPaSCo RISC-V PE with DMI port (See [supported cores](Core-Support))
+2. Bitstream generated with feature `DmiDebug`
+3. TaPaSCo host application with RISC-V Debug Generator
+4. OpenOCD patch and build with TaPaSCo driver
+5. RISC-V version of GDB
 
 ## Step by Step Guide
 
@@ -21,10 +20,6 @@ If not yet merged checkout https://github.com/esa-tu-darmstadt/tapasco-riscv/pul
   * tapasco-riscv/piccolo32_pe/piccolo32_pe.xpr
   * tapasco-riscv/swerv_pe/swerv_pe.xpr
 
-
-### TaPaSCo version with AXI-to-DMI or AXI-to-JTAG module
-
-If not yet merged checkout https://github.com/kmeinhar/tapasco/pull/1
 
 
 ### Bitstream generated with feature `DmiDebug` or `JtagDebug`
