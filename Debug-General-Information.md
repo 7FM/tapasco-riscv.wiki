@@ -3,7 +3,7 @@
 RISC-V standardized debugging of cores with a [Debug Specification](https://github.com/riscv/riscv-debug-spec).
 A core component of it is a Debug Module (DM) with features like run control, register and memory access.
 In this [thesis](https://github.com/esa-tu-darmstadt/tapasco-riscv/files/5753870/thesis.pdf) TaPaSCo support for this Debug Module was implemented.
-When everything is setup correctly full debug support in GDB was possible.
+When everything is setup correctly full debug support in GDB is possible.
 This includes the following features:
 * Run Control
 * Register Access
@@ -12,7 +12,7 @@ This includes the following features:
 * Downloading *.elf files
 
 The image below shows the architecture of all components required to enable the features above.
-
+On the right most side the two [supported cores](Core-Support)
 
 ![OpenOCD_Setup_Impl_DMI](https://user-images.githubusercontent.com/56924345/103346707-1baf7c00-4a95-11eb-8988-f352851e5f64.jpg)
 
