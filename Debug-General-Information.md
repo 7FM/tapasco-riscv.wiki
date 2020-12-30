@@ -1,1 +1,17 @@
-TBD
+## Introduction
+
+The components in this repository were initially implementation during [this thesis](uploads/1e2a853f1048cae1e2dcd8c32d0afff5/thesis.pdf).
+The goal is to enable GDB debugging of TaPaSCo packaged RISC-V PEs.
+For this purpose the following architecture is neccessary:
+
+
+
+
+## Required Setup
+
+1. TaPaSCo RISC-V PE with JTAG/DMI port
+2. TaPaSCo version with AXI-to-DMI or AXI-to-JTAG module
+3. Bitstream generated with feature `DmiDebug` or `JtagDebug`
+4. TaPaSCo host application with RISC-V Debug Generator
+5. OpenOCD patch and build with TaPaSCo driver
+6. RISC-V version of GDB
