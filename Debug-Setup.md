@@ -42,6 +42,7 @@ The second one is PE ID of the RISC-V core.
 * `./bootstrap`
 * `./configure --enable-tapascojtag`
 * `sudo make install`
+* Start OpenOCD with config file `openocd -f PATH_TO_THIS_REPO/software/tapasco.cfg`
 
 ### RISC-V version of GDB
 
