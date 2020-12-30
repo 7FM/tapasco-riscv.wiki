@@ -14,7 +14,8 @@ This includes the following features:
 The image below shows the architecture of all components required to enable the features above.
 
 
-![OpenOCD_Setup_Impl](https://user-images.githubusercontent.com/56924345/103345098-be193080-4a90-11eb-9eb2-08820acb7d97.png)
+![OpenOCD_Setup_Impl_DMI](https://user-images.githubusercontent.com/56924345/103346707-1baf7c00-4a95-11eb-8988-f352851e5f64.jpg)
+
 
 
 ## Required Setup
