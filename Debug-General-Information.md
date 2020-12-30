@@ -19,7 +19,7 @@ The image below shows the architecture of all components required to enable the 
 
 ## Required Setup
 
-1. TaPaSCo RISC-V PE with JTAG/DMI port
+1. TaPaSCo RISC-V PE with DMI port
 2. TaPaSCo version with AXI-to-DMI or AXI-to-JTAG module
 3. Bitstream generated with feature `DmiDebug`
 4. TaPaSCo host application with RISC-V Debug Generator
@@ -28,3 +28,6 @@ The image below shows the architecture of all components required to enable the 
 
 ## Debug Specification Terminology
 
+* Debug Module (DM): Direct access to the RISC-V core. Features enabled through CSRs
+* Debug Transport Module (DTM): Converts a transport protocol (e.g. JTAG, AXI) to DMI
+* Debug Module Interface (DMI): Connects DTM and DM
