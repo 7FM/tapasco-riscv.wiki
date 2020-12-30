@@ -1,6 +1,6 @@
 ## Introduction
 
-The components in this repository were initially implementation during [this thesis](https://github.com/esa-tu-darmstadt/tapasco-riscv/files/5753870/thesis.pdf)
+Debugging support for RISC-V cores was implemented in [this thesis](https://github.com/esa-tu-darmstadt/tapasco-riscv/files/5753870/thesis.pdf)
 .
 The goal is to enable GDB debugging of TaPaSCo packaged RISC-V PEs.
 For this purpose the following architecture is neccessary:
