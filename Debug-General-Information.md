@@ -4,7 +4,7 @@ The components in this repository were initially implementation during [this the
 The goal is to enable GDB debugging of TaPaSCo packaged RISC-V PEs.
 For this purpose the following architecture is neccessary:
 
-
+![OpenOCD_Setup_Impl](https://user-images.githubusercontent.com/56924345/103345098-be193080-4a90-11eb-9eb2-08820acb7d97.png)
 
 
 ## Required Setup
