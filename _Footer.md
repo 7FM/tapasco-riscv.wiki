@@ -1,4 +1,6 @@
-## Debugging
+## Other pages:
+
+### Debugging
 
 * [General Information](Debug-General-Information)
 * [Installation and Setup](Debug-Setup)
