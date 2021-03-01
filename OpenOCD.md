@@ -15,4 +15,4 @@
     * `./bootstrap`
     * `./configure --enable-tapascojtag`
     * `make`
-    * `make install` (requires root permissions, otherwise use `src/openocd` as binary)
+    * `make install` (requires root permissions, otherwise directly use `src/openocd` as the binary)
