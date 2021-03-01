@@ -28,8 +28,8 @@ Currently supported is Piccolo and SweRV core (See [supported cores](Core-Suppor
 
 Currently the RISC-V debug generator is only available in Rust.
 
-The debug generator is provided in the Rust library in software/riscv_debug_generator.
-An example application that uses it is in software/riscv_debug_generator_example.
+The debug generator is provided in the Rust library in debugging/riscv_debug_generator.
+An example application that uses it is in debugging/riscv_debug_generator_example.
 The example software expects two arguments.
 The first is the binary *.bin file that is executed on the RISC-V core.
 The second one is PE ID of the RISC-V core.
