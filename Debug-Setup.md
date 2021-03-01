@@ -3,7 +3,7 @@
 1. TaPaSCo RISC-V PE with DMI port (See [supported cores](Core-Support))
 2. Bitstream generated with feature `DmiDebug`
 3. TaPaSCo host application with RISC-V Debug Generator
-4. OpenOCD patch and build with TaPaSCo driver
+4. [Patched](OpenOCD) OpenOCD
 5. RISC-V version of GDB
 
 ## Step by Step Guide
@@ -37,12 +37,8 @@ The second one is PE ID of the RISC-V core.
 
 ### OpenOCD patch and build with TaPaSCo driver
 
-* Download [RISC-V version](https://github.com/riscv/riscv-openocd) of OpenOCD
-* Apply the TaPaSCo patch to it: `git apply PATH_TO_THIS_REPO/software/tapasco-openocd.patch`
-* `./bootstrap`
-* `./configure --enable-tapascojtag`
-* `sudo make install`
-* Start OpenOCD with config file `openocd -f PATH_TO_THIS_REPO/software/tapasco.cfg`
+* Install [patched version of OpenOCD](OpenOCD)
+* Start OpenOCD with config file `openocd -f PATH_TO_THIS_REPO/debugging/tapasco.cfg`
 
 ### RISC-V version of GDB
 
