@@ -1,0 +1,37 @@
+# Verilator Testbench
+TODO description
+
+### Building & Installing Verilator in place
+
+1. Building [Verilator](https://github.com/verilator/verilator.git) in place
+    * `git clone https://github.com/verilator/verilator.git`
+    * `cd verilator`
+    * ```export VERILATOR_ROOT=`pwd` ```
+    * `autoconf`
+    * `./configure`
+    * `make -j$(nprocs)`
+    * `cd ..`
+2. Add the compiled [Verilator](https://github.com/verilator/verilator.git) binaries to your PATH
+    * ```export PATH=`pwd`/verilator/bin:$PATH```
+
+### Build & Run the SCR1 Verilator Testbench
+1. Build & install [Verilator](https://github.com/verilator/verilator.git)
+2. [Install OpenOCD & C Cap'n Proto](OpenOCD)
+3. Set CAPN_PATH: i.e. ```export CAPN_PATH=`pwd`/c-capnproto```
+4. Compile Testbench
+    * `cd tapasco-riscv/debugging/logdbg`
+    * `make preparebuild`
+    * `make scr1`
+    * `make sim`
+5. Start testbench: `./sim_build/scr1_top_tb_axi_dmi/Vscr1_top_tb_axi_dmi -o`
+6. Connect with [OpenOCD](OpenOCD) to the created socket `/tmp/riscv-debug.sock`
+7. Start debugging with i.e. gdb
+8. When done: stop the testbench with CTRL+C
+
+### Testbench Options
+| Option | Description |
+| ------ | ----------- |
+| -o     | Start socket `/tmp/riscv-debug.sock` for [patched OpenOCD](OpenOCD) |
+| -t `<trace.vcd>` | Create a gtkwave compatible .vcd trace of the debug session |
+| -v `<N>` | Set the verbosity level. Currently unused. |
+| -s `<N>` | Set count of cycles to execute before recording a trace or starting the socket for OpenOCD. Should not be required. |

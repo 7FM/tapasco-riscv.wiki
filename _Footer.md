@@ -7,5 +7,6 @@
 * [Host Application](Debug-Host-Application)
 * [OpenOCD](OpenOCD)
 * [Core Support](Core-Support)
+* [Verilator Debugger](Verilator-Testbench)
 * [Python Debugger](Python-Debugger)
 
