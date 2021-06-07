@@ -1,7 +1,7 @@
 ## Building OpenOCD
 
 1. Get the patched version of [RISC-V OpenOCD](https://github.com/7FM/riscv-openocd)
-2. Select correct branch depending on the RISC-V core
+2. Select the correct branch depending on the RISC-V core
     | Core | Branch | Note |
     | ---- | ------ | ---- |
     | SweRV | riscv-tapasco-swerv | System bus access is disabled. |
