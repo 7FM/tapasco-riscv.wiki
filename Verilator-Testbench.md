@@ -1,5 +1,4 @@
-# Verilator Testbench
-TODO description
+For examining internal signals it can be useful to debug the core in a simulated environment. The following sections describe how to setup a system where gdb can be used to communicate with a simulated version of the core. The setup is similar to the one shown in [this diagram](Debug-General-Information). However, instead of the `TaPaSCo Application` forwarding the signals to the AXI interface of a live device, they are sent to the [Verilator](https://github.com/verilator/verilator.git) simulated core.
 
 ### Building & Installing Verilator in place
 
