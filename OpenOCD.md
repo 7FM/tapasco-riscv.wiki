@@ -1,6 +1,13 @@
 ## Building OpenOCD
 
-1. Get the patched version of [RISC-V OpenOCD](https://github.com/cahz/riscv-openocd)
+1. Get the patched version of [RISC-V OpenOCD](https://github.com/7FM/riscv-openocd)
+2. Select the correct branch depending on the RISC-V core
+    | Core | Branch | Note |
+    | ---- | ------ | ---- |
+    | SweRV | riscv-tapasco-swerv | System bus access is disabled. |
+    | SCR1 | riscv-tapasco-scr1-no-bursts | Write and read bursts are disabled. |
+    | SCR1 | riscv-tapasco-scr1-write-bursts | Only read bursts are disabled. |
+    | Default | riscv-tapasco | |
 3. Compile [C Cap'n Proto](https://github.com/opensourcerouting/c-capnproto)
     * `git clone https://github.com/opensourcerouting/c-capnproto`
     * `cd c-capnproto`
