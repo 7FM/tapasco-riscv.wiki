@@ -12,6 +12,9 @@ For examining internal signals it can be useful to debug the core in a simulated
     * `cd ..`
 2. Add the compiled [Verilator](https://github.com/verilator/verilator.git) binaries to your PATH
     * ```export PATH=`pwd`/verilator/bin:$PATH```
+3. Check the selected C++ standard in `verilator/include/verilated.mk`:
+    * to build the testbench at least the C++17 standard is required -> modify `CFG_CXXFLAGS_STD_NEWEST` accordingly if an older standard is set, i.e. change `-std=gnu++14` to `-std=gnu++17`
+
 
 ### Build & Run the SCR1 Verilator Testbench
 1. Build & install [Verilator](https://github.com/verilator/verilator.git)
