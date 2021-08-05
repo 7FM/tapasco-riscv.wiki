@@ -16,16 +16,17 @@ For examining internal signals it can be useful to debug the core in a simulated
     * to build the testbench at least the C++17 standard is required -> modify `CFG_CXXFLAGS_STD_NEWEST` accordingly if an older standard is set, i.e. change `-std=gnu++14` to `-std=gnu++17`
 
 
-### Build & Run the SCR1 Verilator Testbench
+### Build & Run the SCR1 or CVA6 Verilator Testbench
 1. Build & install [Verilator](https://github.com/verilator/verilator.git)
 2. [Install OpenOCD & C Cap'n Proto](OpenOCD)
 3. Set CAPN_PATH: i.e. ```export CAPN_PATH=`pwd`/c-capnproto```
 4. Compile Testbench
     * `cd tapasco-riscv/debugging/logdbg`
+    * `cd scr1_sim` or `cd cva6_sim`
     * `make preparebuild`
-    * `make scr1`
+    * `make scr1` or `make cva6`
     * `make sim`
-5. Start testbench: `./sim_build/scr1_top_tb_axi_dmi/Vscr1_top_tb_axi_dmi -o`
+5. Start testbench: `./sim_build/scr1_top_tb_axi_dmi/Vscr1_top_tb_axi_dmi -o` or `./sim_build/ariane_custom_tb_top/Variane_custom_tb_top -o`
 6. Connect with [OpenOCD](OpenOCD) to the created socket `/tmp/riscv-debug.sock`
 7. Start debugging with i.e. gdb
 8. When done: stop the testbench with CTRL+C

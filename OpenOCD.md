@@ -7,6 +7,7 @@
     | SweRV | riscv-tapasco-swerv | System bus access is disabled. |
     | SCR1 | riscv-tapasco-scr1-no-bursts | Write and read bursts are disabled. |
     | SCR1 | riscv-tapasco-scr1-write-bursts | Only read bursts are disabled. |
+    | CVA6 | riscv-tapasco-cva6 | Patched write bursts as in riscv-tapasco-scr1-write-bursts and replaced read bursts of `length=n` with `n` bursts of `length=1`. |
     | Default | riscv-tapasco | |
 3. Compile [C Cap'n Proto](https://github.com/opensourcerouting/c-capnproto)
     * `git clone https://github.com/opensourcerouting/c-capnproto`

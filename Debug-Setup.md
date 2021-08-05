@@ -12,7 +12,7 @@
 
 Currently supported is Piccolo and SweRV core (See [supported cores](Core-Support)).
 
-* Execute `make piccolo32_pe`,`make piccolo64_pe` or `make swerv_pe` this creates the DMI version
+* Execute `make piccolo32_pe`,`make piccolo64_pe`, `make swerv_pe`, `make scr1_pe` or `make cva6_pe` this creates the DMI version
 * Be aware that the import during this command does not override the old version in tapasco_workspace/core
 * Make sure that the DMI/JTAG port was properly inserted by opening the PE in vivado 
   * tapasco-riscv/piccolo32_pe/piccolo32_pe.xpr
