@@ -31,6 +31,9 @@ The current address segmentation is listed below and is configurable in the corr
 
 The RISC-V debug specification defines multiple ways of reading and writing from/to memory through the debug module. However, CVA6 only supports burst read and write access! 
 
-__Warning__: Reading is bugged for bursts of multiple words. The current fix is only reading a single word burst. This problem also occured in SCR1. We therefore suspect, that there is a problem with the OpenOCD implementation for TaPaSCo.
+__Warning__: Reading is bugged for bursts of multiple words. The current fix is only reading a single word burst (see: https://github.com/7FM/riscv-openocd/commit/e5311996673686a466fecea7e49f248d602ba918).
+Write bursts are bugged too and cause duplicate writes at the end of each burst.
+This was mitigated by filtering out certain requests that triggered undesired write actions (see: https://github.com/7FM/riscv-openocd/commit/f189fd2c477f07386e062d75b7f8af6473919f34#).
+Both problems also occurred in SCR1. We therefore suspect, that there is a problem with the OpenOCD implementation for TaPaSCo.
 
 ![](cva6_pe.jpg)
