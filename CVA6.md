@@ -25,7 +25,7 @@ The current address segmentation is listed below and is configurable in the corr
 | RVController | 0x0000000011000000 | 0x00010000 | 
 | Debug | 0x0000000012000000 | 0x0000000000001000 | 
 | Timer (CLINT) | 0x0000000013000000 | 0x00000000000C0000 | 
-| DMA | 0x0001000000000000 | rest | 
+| DMA | 0x0001000000000000 | 0xFFFFFFFFFFFF | 
 
 ## Debug Memory Access
 
